@@ -1,0 +1,92 @@
+# Hybrid RAG Information Retrieval System
+# Requirements File
+# 
+# Install with: pip install -r requirements.txt
+# 
+# Note: For CPU-only installation, use the CPU versions of torch and faiss
+
+# =============================================================================
+# Core Dependencies
+# =============================================================================
+
+# Scientific Computing
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# =============================================================================
+# NLP and Embeddings
+# =============================================================================
+
+# Sentence Transformers for embeddings
+sentence-transformers>=2.2.0
+
+# Transformers for LLM
+transformers>=4.30.0
+
+# PyTorch (CPU version for lightweight deployment)
+# For GPU: pip install torch --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
+
+# Tokenizers
+tokenizers>=0.13.0
+
+# =============================================================================
+# Vector Database
+# =============================================================================
+
+# FAISS for similarity search (CPU version)
+# For GPU: pip install faiss-gpu
+faiss-cpu>=1.7.4
+
+# =============================================================================
+# Document Processing
+# =============================================================================
+
+# PDF processing
+pymupdf>=1.22.0
+
+# Word document processing
+python-docx>=0.8.11
+
+# =============================================================================
+# Web Interface
+# =============================================================================
+
+# Streamlit for UI
+streamlit>=1.25.0
+
+# =============================================================================
+# Utilities
+# =============================================================================
+
+# Progress bars
+tqdm>=4.65.0
+
+# Data classes backport (Python < 3.10)
+# dataclasses>=0.6; python_version < "3.7"
+
+# =============================================================================
+# Optional: Development Dependencies
+# =============================================================================
+
+# Testing
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+
+# Code formatting
+# black>=23.0.0
+# isort>=5.12.0
+
+# Type checking
+# mypy>=1.0.0
+
+# =============================================================================
+# Optional: Evaluation Dependencies
+# =============================================================================
+
+# For evaluation metrics
+# ranx>=0.3.0
+# ir-measures>=0.3.0

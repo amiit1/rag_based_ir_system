@@ -1,0 +1,44 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Runtime generated directories
+indexes/
+data/
+
+# Uploaded documents (user data)
+*.pdf
+*.docx
+
+# Environment variables (if added later)
+.env
+.env.local
+
+# HuggingFace cache (downloaded models)
+.cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
